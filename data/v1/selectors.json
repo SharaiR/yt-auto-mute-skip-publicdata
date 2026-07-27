@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "version": "2026.08.11-004",
+  "updatedAt": "2026-08-11T10:45:00Z",
+  "selectors": {
+    "video": {
+      "css": [
+        "video"
+      ]
+    },
+    "adMarkers": {
+      "css": [
+        ".html5-video-player.ad-showing",
+        ".html5-video-player.ad-interrupting",
+        ".html5-video-player .video-ads",
+        ".html5-video-player .ytp-ad-player-overlay-layout",
+        ".html5-video-player .ytp-ad-module",
+        ".html5-video-player .ytp-ad-overlay-container",
+        ".html5-video-player .ytp-video-interstitial-buttoned-centered-layout",
+        ".html5-video-player .ytp-ad-badge"
+      ]
+    },
+    "skipButtons": {
+      "css": [
+        ".html5-video-player .video-ads button[id^='skip-button']",
+        ".html5-video-player .ytp-ad-player-overlay-layout__skip-or-preview-container button[id^='skip-button']",
+        ".html5-video-player .ytp-video-interstitial-buttoned-centered-layout button[id^='skip-button']",
+        ".html5-video-player .ytp-skip-ad button[id^='skip-button']",
+        ".html5-video-player button[id^='skip-button']",
+        ".html5-video-player button.ytp-skip-ad-button.ytp-ad-component--clickable",
+        ".html5-video-player button.ytp-skip-ad-button",
+        ".html5-video-player button.ytp-ad-skip-button",
+        ".html5-video-player button.ytp-ad-skip-button-modern",
+        ".html5-video-player .ytp-ad-skip-button-container button",
+        ".html5-video-player .ytp-ad-player-overlay-layout__skip-or-preview-container button",
+        ".html5-video-player .ytp-video-interstitial-buttoned-centered-layout button",
+        ".html5-video-player button[aria-label*='Skip']",
+        ".html5-video-player button[aria-label*='Пропустить']"
+      ],
+      "xpath": [
+        ".//button[contains(normalize-space(.), 'Skip') or contains(normalize-space(.), 'Пропустить')]"
+      ]
+    }
+  }
+}

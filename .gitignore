@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Local environment
+.env
+*.local
+README.private.md
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test cache
+.pytest_cache/
+
+# Python packaging/build output
+*.egg-info/
+build/
+dist/
